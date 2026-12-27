@@ -2,6 +2,8 @@
 
 My personal portfolio: an interactive, responsive site with light and dark themes.
 
+**Live site:** https://gayathri-portfolio-2026.vercel.app
+
 **Built with** Next.js, React, TypeScript, Tailwind CSS and Framer Motion.
 
 ## Run it locally
